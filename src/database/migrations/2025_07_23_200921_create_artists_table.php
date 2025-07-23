@@ -11,8 +11,13 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('livewire:layouts', function (Blueprint $table) {
+        Schema::create('artists', function (Blueprint $table) {
             $table->id();
+            $table->string('name');
+            $table->date('birthdate');
+            $table->string('music');
+            $table->string('youtube')->nullable();
+            $table->string('image')->nullable(); // untuk gambar artist
             $table->timestamps();
         });
     }
@@ -22,6 +27,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('livewire:layouts');
+        Schema::dropIfExists('artists');
     }
 };
