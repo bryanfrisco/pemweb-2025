@@ -1,3 +1,7 @@
 db/data/*
 */db/data/*
 ../db/data/*
+
+# Berkas lokal yang tidak boleh ikut ter-commit
+.env
+nginx/ssl/*.key
